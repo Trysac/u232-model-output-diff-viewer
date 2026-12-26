@@ -28,6 +28,15 @@ console.log(html);
 
 The input file is a JSON object with optional `title`, a `baseline` model name and a `cases` array. Each case has a string `id`, a string `prompt` and an `outputs` object mapping model names to string outputs. `parseComparison` validates that shape and the limits below before any HTML is rendered.
 
+## Command line
+
+Run it from a clone of this repository:
+
+```sh
+npm ci && npm run build
+node dist/bin.js comparison.json > comparison.html
+```
+
 ## API
 
 The public entry point is `src/index.ts`.
